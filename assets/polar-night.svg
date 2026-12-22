@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="396" viewBox="0 0 1440 396">
+ <title>Nord Polar Night · A dark theme for Firefox</title>
+ <desc>A red fox under the northern lights on a snowy ridge.</desc>
+ <defs>
+  <clipPath id="frame"><rect width="1440" height="396" rx="40"/></clipPath>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#1b263c"/><stop offset=".49" stop-color="#354f6e"/><stop offset="1" stop-color="#81a1c1"/>
+  </linearGradient>
+  <linearGradient id="veil">
+   <stop stop-color="#242e40"/><stop offset=".32" stop-color="#273347" stop-opacity=".99"/><stop offset=".63" stop-color="#28384d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="aurora" x1=".33" x2=".6" y1="0" y2="1">
+   <stop stop-color="#76d4b8" stop-opacity="0"/><stop offset=".59" stop-color="#81d3bf" stop-opacity=".48"/><stop offset="1" stop-color="#b9ffdf"/>
+  </linearGradient>
+  <linearGradient id="ice" x1="0" y1="0" x2="1" y2=".6">
+   <stop stop-color="#a8fbce"/><stop offset=".55" stop-color="#8fbcbb"/><stop offset="1" stop-color="#7eabcc"/>
+  </linearGradient>
+  <linearGradient id="coat" x1="0" y1="0" x2=".6" y2="1">
+   <stop stop-color="#f9b36b"/><stop offset=".74" stop-color="#d87547"/><stop offset="1" stop-color="#ad4e3e"/>
+  </linearGradient>
+  <path id="pine" d="M0 0-7 22-4 20-12 38-7 36-16 56-3 52-3 62H3V52L16 56 7 36 12 38 4 20 7 22Z"/>
+  <path id="star" d="M0-8 1.6-1.6 7 0 1.6 1.6 0 8-1.6 1.6-7 0-1.6-1.6Z"/>
+ </defs>
+ <g clip-path="url(#frame)">
+  <rect width="1440" height="396" fill="url(#sky)"/>
+  <path fill="url(#aurora)" opacity=".72" d="M465 320Q699 101 906 139C1092 175 1100 5 1480 16V-45H685Z"/>
+  <path fill="url(#aurora)" opacity=".9" d="M519 315C658 166 746 122 888 130S1073 106 1248-42H590Z"/>
+  <path fill="url(#aurora)" opacity=".75" d="M602 236Q715 67 886 97T1112-24H801Z"/>
+  <path fill="none" stroke="#adf3d9" stroke-width="2" opacity=".6" d="M684 178C790 108 835 131 916 131S1069 103 1160 29"/>
+  <g fill="#e5e9f0">
+   <circle cx="850" cy="169" r="52" opacity=".11"/><circle cx="850" cy="169" r="39"/>
+   <use xlink:href="#star" x="763" y="61"/><use xlink:href="#star" x="1032" y="38"/><use xlink:href="#star" x="1286" y="102"/>
+   <path d="M656 66h4v4h-4zM702 125h3v3h-3zM788 101h3v3h-3zM866 49h4v4h-4zM942 59h3v3h-3zM978 94h3v3h-3zM921 162h4v4h-4zM1012 142h3v3h-3zM1211 71h3v3h-3zM1310 42h4v4h-4zM1395 83h3v3h-3zM1266 160h3v3h-3zM728 188h4v4h-4z"/>
+  </g>
+  <path fill="#6883a0" d="M419 318 712 202 769 236 864 184 937 222 1036 182 1147 251 1308 168 1440 246V396H419Z"/>
+  <path fill="#c6d9e8" d="M789 225 864 184 937 222 887 207 867 214 850 203ZM1196 232 1308 168 1384 213 1338 200 1321 213 1302 188 1271 217 1277 201Z"/>
+  <path fill="#435a78" d="M488 308 710 163 733 189 756 186 832 249 870 236 999 306 1130 291 1304 230 1440 164V396H488Z"/>
+  <path fill="#a6c2d8" d="M599 236 710 163 733 189 756 186 808 229 757 198 752 216 710 182 689 224 689 195Z"/>
+  <path fill="#30435d" d="M439 293Q663 234 774 297T1014 302L1323 251 1440 209V396H439Z"/>
+  <g fill="#213149">
+   <use xlink:href="#pine" transform="translate(1357 144) scale(2.6)"/>
+   <use xlink:href="#pine" transform="translate(1306 206) scale(1.7)"/>
+   <use xlink:href="#pine" transform="translate(1411 67) scale(3.9)"/>
+   <use xlink:href="#pine" transform="translate(711 242) scale(1.5)"/>
+   <use xlink:href="#pine" transform="translate(744 276) scale(.93)"/>
+   <use xlink:href="#pine" transform="translate(767 291) scale(.6)"/>
+   <path d="M397 306Q637 271 766 319L973 347 1440 241V396H397Z"/>
+  </g>
+  <path fill="#b9cede" d="M684 396 970 338 1144 312 1233 311 1376 289 1440 291V396Z"/>
+  <path fill="#edf3f7" d="M684 396 970 338 1144 312 1233 311 1376 289 1440 291 1292 311 1236 331 1104 333 1014 360 1029 349Z"/>
+  <path fill="#718ba7" d="M846 396 1000 366 972 380 1212 340 1170 365 1440 312V396Z"/>
+  <ellipse cx="1138" cy="323" rx="110" ry="7" fill="#728ba7" opacity=".55"/>
+  <g>
+   <path fill="#b55337" d="M1092 157 1069 109 1109 139Z"/>
+   <path fill="url(#coat)" d="M1085 147 1111 100 1120 152 1140 193C1172 219 1209 253 1205 292Q1201 321 1171 323L1076 324 1085 274Q1058 256 1062 221L1052 198 1001 179 1040 164 1059 144Z"/>
+   <path fill="#633e40" d="M1096 149 1108 118 1112 154Z"/>
+   <path fill="#ffeacd" d="M1001 179 1050 179 1092 166 1073 195 1100 188Q1071 216 1102 252L1085 278Q1052 253 1061 218L1051 200Z"/>
+   <path fill="#2e3440" d="M1000 179 1018 173 1011 185ZM1049 163 1065 158 1059 165ZM1083 272 1095 283 1085 323H1057Q1058 315 1072 313Z"/>
+   <path fill="#b65335" d="M1110 209 1115 284 1106 321 1088 321 1101 293Z"/>
+   <path fill="#d87241" d="M1157 293C1248 318 1253 209 1341 259Q1301 259 1288 290C1268 333 1211 346 1158 315Z"/>
+   <path fill="#fff1d9" d="M1264 260Q1300 235 1341 259 1304 258 1284 297L1280 278 1265 285 1272 267Z"/>
+   <path fill="#a54c37" d="M1161 245Q1119 260 1138 309L1117 316 1113 324H1176Q1211 318 1205 283L1188 303Q1179 251 1161 245Z"/>
+  </g>
+  <rect width="1440" height="396" fill="url(#veil)"/>
+  <g font-family="Helvetica,Arial,sans-serif">
+   <text x="64" y="92" fill="#a6ebe2" font-family="Menlo,Consolas,monospace" font-size="26" font-weight="bold" letter-spacing="4">FIREFOX THEME</text>
+   <text x="55" y="209" font-size="119" font-weight="bold" letter-spacing="-5" fill="#f3f6fa">Nord</text>
+   <text x="57" y="305" font-size="93" letter-spacing="-3" fill="#b6def2">Polar Night</text>
+   <g transform="translate(65 345)" stroke-width="10">
+    <path stroke="#88c0d0" d="M0 0h46"/><path stroke="#8fbcbb" d="M46 0h46"/><path stroke="#a3be8c" d="M92 0h46"/><path stroke="#ebcb8b" d="M138 0h46"/><path stroke="#d08770" d="M184 0h46"/><path stroke="#bf616a" d="M230 0h46"/><path stroke="#b48ead" d="M276 0h46"/>
+   </g>
+  </g>
+ </g>
+</svg>
